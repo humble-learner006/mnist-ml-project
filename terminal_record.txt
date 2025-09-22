@@ -1,0 +1,47 @@
+5-Machine Learning\Project> conda activate ml
+(ml) PS C:\Users\like\OneDrive - CUHK-Shenzhen\01-Aalto\03-05-Machine Learning\Project> python -u "c:\Users\like\OneDrive - CUHK-Shenzhen\01-Aalto\03-05-Machine Learning\Project\test_pytorch.py"
+2.5.1
+False
+(ml) PS C:\Users\like\OneDrive - CUHK-Shenzhen\01-Aalto\03-05-Machine Learning\Project> python -u "c:\Users\like\OneDrive - CUHK-Shenzhen\01-Aalto\03-05-Machine Learning\Project\preprocessing.py"
+Downloading http://yann.lecun.com/exdb/mnist/train-images-idx3-ubyte.gz
+Failed to download (trying next):
+HTTP Error 404: Not Found
+
+Downloading https://ossci-datasets.s3.amazonaws.com/mnist/train-images-idx3-ubyte.gz
+Downloading https://ossci-datasets.s3.amazonaws.com/mnist/train-images-idx3-ubyte.gz to ./data\MNIST\raw\train-images-idx3-ubyte.gz
+100.0%
+Extracting ./data\MNIST\raw\train-images-idx3-ubyte.gz to ./data\MNIST\raw
+
+Downloading http://yann.lecun.com/exdb/mnist/train-labels-idx1-ubyte.gz
+Failed to download (trying next):
+HTTP Error 404: Not Found
+
+Downloading https://ossci-datasets.s3.amazonaws.com/mnist/train-labels-idx1-ubyte.gz
+Downloading https://ossci-datasets.s3.amazonaws.com/mnist/train-labels-idx1-ubyte.gz to ./data\MNIST\raw\train-labels-idx1-ubyte.gz
+100.0%
+Extracting ./data\MNIST\raw\train-labels-idx1-ubyte.gz to ./data\MNIST\raw
+
+Downloading http://yann.lecun.com/exdb/mnist/t10k-images-idx3-ubyte.gz
+Failed to download (trying next):
+HTTP Error 404: Not Found
+
+Downloading https://ossci-datasets.s3.amazonaws.com/mnist/t10k-images-idx3-ubyte.gz
+Downloading https://ossci-datasets.s3.amazonaws.com/mnist/t10k-images-idx3-ubyte.gz to ./data\MNIST\raw\t10k-images-idx3-ubyte.gz
+100.0%
+Extracting ./data\MNIST\raw\t10k-images-idx3-ubyte.gz to ./data\MNIST\raw
+
+Downloading http://yann.lecun.com/exdb/mnist/t10k-labels-idx1-ubyte.gz
+Failed to download (trying next):
+HTTP Error 404: Not Found
+
+Downloading https://ossci-datasets.s3.amazonaws.com/mnist/t10k-labels-idx1-ubyte.gz
+Downloading https://ossci-datasets.s3.amazonaws.com/mnist/t10k-labels-idx1-ubyte.gz to ./data\MNIST\raw\t10k-labels-idx1-ubyte.gz
+100.0%
+Extracting ./data\MNIST\raw\t10k-labels-idx1-ubyte.gz to ./data\MNIST\raw
+
+Number of training samples: 60000
+Number of test samples: 10000
+Sample image shape (flattened): torch.Size([784])
+Sample label: 5
+Min pixel value in training set: 0.0
+Max pixel value in training set: 1.0
